@@ -1,4 +1,4 @@
-# whitengold
+# baseball
 [![Test status](https://github.com/whitengold/whitengold/workflows/Test/badge.svg)](https://github.com/whitengold/whitengold/actions/workflows/test.yml)
 
 <img src="pictures/logo.png" width="250" alt="whitengold logo">
